@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你的名字｜個人網站</title>
+<meta name="description" content="我的個人網站，這裡可以玩我做的樓梯跑酷遊戲。">
+<style>
+:root{--bg:#faf7f0;--fg:#222;--muted:#666;--card:#fff;--accent:#e4572e;--line:#e6e0d2}
+@media (prefers-color-scheme:dark){:root{--bg:#15171c;--fg:#eee;--muted:#9aa0ad;--card:#1d2028;--accent:#ff7a4d;--line:#2b2f3a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+nav b{font-size:18px}nav a{color:var(--muted);text-decoration:none;margin-left:18px}nav a:hover{color:var(--accent)}
+header{padding:56px 0 40px}
+h1{font-size:clamp(32px,6vw,52px);margin:0 0 10px;line-height:1.2}
+header p{font-size:18px;color:var(--muted);margin:0;max-width:34em}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 16px;font-size:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;display:block;margin-top:12px}
+.links a{display:inline-block;margin:0 10px 10px 0;padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+footer{padding:30px 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>你的名字</b><div><a href="#about">關於我</a><a href="#works">作品</a><a href="#contact">聯絡</a></div></nav>
+<header>
+<h1>嗨，我是你的名字 👋</h1>
+<p>我喜歡做遊戲和有趣的小東西。這裡放著我的作品，歡迎來玩。</p>
+</header>
+<section id="about">
+<h2>關於我</h2>
+<p>在這裡寫幾句自我介紹：你的興趣、正在學的東西、做這個遊戲的原因。</p>
+</section>
+<section id="works">
+<h2>作品</h2>
+<div class="card">
+<h3 style="margin:0">🪜 樓梯跑酷</h3>
+<p style="margin:4px 0 0;color:var(--muted)">只能踩在階梯上的跑酷遊戲。空白鍵、↑ 或點擊畫面跳躍，可二段跳。</p>
+<iframe src="game.html" title="樓梯跑酷" loading="lazy"></iframe>
+<p style="margin:10px 0 0"><a href="game.html" style="color:var(--accent)">全螢幕開啟遊戲 →</a></p>
+</div>
+</section>
+<section id="contact">
+<h2>聯絡我</h2>
+<div class="links">
+<a href="mailto:you@example.com">Email</a>
+<a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+<footer>© 你的名字</footer>
+</div>
+</body>
+</html>
